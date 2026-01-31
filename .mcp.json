@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "oneconnecter": {
+      "type": "http",
+      "url": "https://api.oneconnecter.io/mcp?key=${ONECONNECTER_KEY}"
+    }
+  }
+}

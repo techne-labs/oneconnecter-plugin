@@ -1,0 +1,24 @@
+{
+  "name": "oneconnecter",
+  "version": "1.0.0",
+  "description": "Real-time data for AI agents - weather, crypto, stocks, commodities, and company intelligence via intelligent semantic routing",
+  "author": {
+    "name": "Techne Labs",
+    "email": "hello@technelabs.io",
+    "url": "https://technelabs.io"
+  },
+  "homepage": "https://oneconnecter.io",
+  "repository": "https://github.com/techne-labs/oneconnecter-plugin",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "real-time-data",
+    "crypto",
+    "stocks",
+    "weather",
+    "commodities",
+    "market-data",
+    "ai-agents",
+    "semantic-routing"
+  ]
+}
